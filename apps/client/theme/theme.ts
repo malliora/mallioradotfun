@@ -1,0 +1,81 @@
+export const theme = {
+  colors: {
+    background: '#05070F',
+    surface: '#0B1220',
+    surfaceElevated: '#111C2E',
+    surfaceMuted: '#15233B',
+    border: '#1F2B45',
+    borderStrong: '#2B3A60',
+    primary: '#2563EB',
+    primaryStrong: '#1D4ED8',
+    accent: '#38BDF8',
+    success: '#22C55E',
+    warning: '#FBBF24',
+    error: '#EF4444',
+    textPrimary: '#F8FAFF',
+    textSecondary: '#CBD5F5',
+    textMuted: '#94A3B8',
+    overlay: 'rgba(15, 23, 42, 0.72)',
+    inputBackground: '#111C2E',
+    inputBorder: '#1F2B45',
+  },
+  spacing: {
+    xs: 6,
+    sm: 8,
+    md: 12,
+    lg: 16,
+    xl: 20,
+    xxl: 24,
+    gutter: 32,
+  },
+  radii: {
+    sm: 8,
+    md: 12,
+    lg: 16,
+    pill: 999,
+  },
+  typography: {
+    fontFamily: 'Satoshi',
+    fontFamilyAlt: 'Inter',
+    sizes: {
+      xs: 12,
+      sm: 14,
+      md: 16,
+      lg: 18,
+      xl: 20,
+      xxl: 24,
+      display: 32,
+    },
+    lineHeights: {
+      tight: 1.2,
+      normal: 1.4,
+      relaxed: 1.6,
+    },
+  },
+  shadows: {
+    sm: {
+      shadowColor: 'rgba(37, 99, 235, 0.24)',
+      shadowOffset: { width: 0, height: 8 },
+      shadowOpacity: 0.25,
+      shadowRadius: 12,
+      elevation: 6,
+    },
+    md: {
+      shadowColor: 'rgba(29, 78, 216, 0.28)',
+      shadowOffset: { width: 0, height: 12 },
+      shadowOpacity: 0.28,
+      shadowRadius: 18,
+      elevation: 10,
+    },
+  },
+  layout: {
+    sidebarWidth: 280,
+    rightPanelWidth: 340,
+    contentMaxWidth: 980,
+    mobileBreakpoint: 960,
+    tabletBreakpoint: 1200,
+  },
+};
+
+export type Theme = typeof theme;
+
